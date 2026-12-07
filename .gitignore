@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.sqlite3
+*.db
+models/*.pt
+models/*.weights
+outputs/processed_images/*
+outputs/evidence/*
+outputs/challans/*
+data/raw/*
+data/processed/*
+.pytest_cache/

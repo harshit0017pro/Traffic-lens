@@ -1,0 +1,18 @@
+# Phase 1 dashboard and testing dependencies
+streamlit>=1.40
+pandas>=2.2
+pytest>=8.0
+
+# Core modules will be enabled in later approved phases
+numpy>=1.26
+opencv-python>=4.10
+matplotlib>=3.9
+reportlab>=4.2
+
+# Optional computer vision and OCR dependencies
+ultralytics>=8.3
+easyocr>=1.7
+reportlab>=4.2
+# torch>=2.5  # Installed by Ultralytics and EasyOCR; keep commented unless direct use is needed
+# supervision>=0.24
+# scikit-learn>=1.5
